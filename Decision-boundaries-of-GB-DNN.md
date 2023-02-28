@@ -85,5 +85,5 @@ model.fit(x_train, y_train)
 
 -----------
 
-![image](https://user-images.githubusercontent.com/54855771/221876766-8da665a4-d740-4d7e-af4b-43bea0a9fc2e.png)
+![image](https://user-images.githubusercontent.com/54855771/221876899-294c61ee-9a23-494f-887a-184a30291372.png)
 
