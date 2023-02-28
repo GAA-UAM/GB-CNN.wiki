@@ -2,9 +2,9 @@
 - :GBCNN():
 - :GBDNNClassifier()
 
-  Create an instance of the model.
+# Create an instance of the model.
   
-# __init__(**params):
+## __init__(**params):
     
 * Parameters
 ```Python
@@ -19,7 +19,7 @@
                               patience=2)}
 ```
       
-* Methods
+##  Methods
 ```Log
 	fit(X, y[, x_test, y_test])
 	    - Fit the GB-CNN or GB-DNN.
