@@ -6,4 +6,4 @@ GB-CNN is designed to implement Gradient Boosted Convolutional layers for image 
 
 The library is based on a novel approach to training Convolutional Neural Networks and Deep Neural Networks, incorporating Gradient Boosting to produce models with high accuracy and better generalization than traditional CNNs and DNNs. 
 
-This wiki page provides information about model usage, installation, dependencies, and related content.
+This wiki page provides information about model usage, installation, dependencies, model parameters, and related content.
