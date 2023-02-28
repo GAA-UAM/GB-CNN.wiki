@@ -1,10 +1,11 @@
-
-- :GBCNN():
-- :GBDNNClassifier()
+```Python
+model_gbcnn = GBCNN()
+model_gbdnn = GBDNNClassifier()
+```
 
 # Create an instance of the model.
   
-## __init__(**params):
+## __init__(**params)
     
 * Parameters
 ```Python
