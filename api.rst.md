@@ -1,10 +1,6 @@
-Condensed Gradient Boosting
-==========
 
-Condensed Gradient Boosting - Classifier
------
-
-:C_GradientBoostingClassifier():
+- :GBCNN():
+- :GBDNNClassifier()
 
   Create an instance of the model.
   
