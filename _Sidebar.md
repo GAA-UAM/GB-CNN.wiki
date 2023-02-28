@@ -1,1 +1,0 @@
-[Installation](https://github.com/GAA-UAM/GB-CNN/wiki/Installation)
